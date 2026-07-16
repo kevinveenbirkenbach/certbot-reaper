@@ -104,7 +104,7 @@ def main():
         if args.force:
             revoke_and_delete_certificate(cert_name)
         else:
-            answer = input(f"Do you want to revoke and delete this certificate? [y/N]: ").strip().lower()
+            answer = input("Do you want to revoke and delete this certificate? [y/N]: ").strip().lower()
             if answer == 'y':
                 revoke_and_delete_certificate(cert_name)
             else:
