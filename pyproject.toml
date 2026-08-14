@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "certreap"
-version = "0.0.0"
+version = "1.0.0"
 description = "Revoke and delete Let's Encrypt certificates no nginx config references."
 readme = "README.md"
 requires-python = ">=3.10"
